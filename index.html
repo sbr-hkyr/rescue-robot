@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Autonomous Fire-Rescue Robot · Group 07</title><link rel="stylesheet" href="style.css"><script defer src="three.min.js"></script><script defer src="model.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><a class="brand" href="#overview"><i></i>GROUP 07</a><nav></nav><button id="full" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button></header>
+<main>
+<section id="overview"><div><small>Albukhary International University</small>
+<h1>Autonomous<br>fire-rescue<br><em>robot.</em></h1>
+<p>Can a robot show responders what it saw<br> and where it was when it took the photo?</p>
+<a class="action" href="#hardware">Explore the 3D model</a>
+</div><span class="credit">FYP 1 &nbsp; / &nbsp; Indoor simulation</span></section>
+<section id="problem" class="split"><div><small>Background &amp; problem statement</small><h2>Where was<br>the person<em>?</em></h2>
+<p>Before entering a building, responders may have little information about who is inside. A robot could send a photo, but similar corridors can be hard to tell apart.</p>
+<p>Here, the camera is in the corridor. The person is across a doorway. Reporting the robot’s position as the person’s would send responders to the wrong room.</p>
+<button class="action" id="replay">Replay search</button></div>
+<figure><small>Indoor course · Simulation</small><svg viewBox="0 0 520 365" role="img" aria-label="The robot travels down a corridor and sees a person through the doorway in room B.">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#344244"/></pattern></defs><rect width="520" height="365" fill="url(#grid)"/>
+<path d="M22 335V26H498V335Z M22 216H145M210 216H304M407 216H498 M252 26V216" fill="none" stroke="#8d9a9a" stroke-width="6"/>
+<text x="43" y="64">ROOM A</text><text x="275" y="64">ROOM B</text><text x="43" y="249">CORRIDOR</text>
+<path d="M54 293H260" stroke="#75ded1" stroke-width="3" stroke-dasharray="8 5"/>
+<g id="vision"><path d="M260 293L348 145L469 163Z" fill="#ff633833"/><path d="M260 293L405 149" stroke="#ff6338" stroke-dasharray="5"/></g>
+<g id="bot"><circle cx="260" cy="293" r="11" fill="#75ded1"/><circle cx="260" cy="293" r="20" stroke="#75ded1" fill="none"/></g>
+<circle cx="405" cy="149" r="10" fill="#ff6338"/><circle cx="405" cy="149" r="20" stroke="#ff6338" fill="none"/></svg>
+<figcaption>● &nbsp; Camera position <em>● &nbsp; Staged person</em></figcaption></figure></section>
+<section id="objectives"><div><small>Research objectives</small><h2>What will we test<em>?</em></h2>
+<article><b>Build the robot</b><p>Can a wheeled prototype follow an indoor route and avoid obstacles without continuous steering?</p></article>
+<article><b>Report a sighting</b><p>Can the onboard detector pair a possible sighting with a photo, time and estimated camera position, then send it to an Android phone?</p></article>
+<article><b>Evaluate performance</b><p>Vary lighting, layout and posture. Measure detection precision and recall, route completion, position error and alert delay. Include empty runs to check false alarms.</p></article></div></section>
+<section id="hardware"><div class="stage"><div class="viewer"><div id="canvas"></div><div class="controls"><button id="explode" aria-pressed="false">Explode model</button><button id="reset">Reset view</button></div><small id="hint">Drag to rotate · Scroll to inspect</small></div>
+<div class="details"><small>Hardware / Concept model</small><h2 id="part"></h2><p id="description"></p><div id="tabs"></div></div></div></section>
+<section id="solution" class="split"><div><small>Proposed solution</small><h2>From search<br>to <em>alert.</em></h2><p>Follow one simulated sighting through the proposed system.</p><div id="steps"></div></div>
+<div class="phone"><small>Group 07 &nbsp; / &nbsp; Simulation</small><h3 id="status"></h3><div class="photo"><svg viewBox="0 0 320 205" aria-label="Illustrative indoor camera frame" role="img"><path fill="#485252" d="M0 0H320L209 51H111Z"/><path fill="#818987" d="M0 205L111 145H209L320 205Z"/><path fill="#354142" d="M111 51H209V145H111Z"/><path fill="#131718" d="M22 28L78 52V163L22 192ZM246 52L301 26V193L246 163Z"/><circle cx="177" cy="81" r="10"/><path d="M165 96Q177 87 189 96L193 120H186L185 150H178L176 123L173 150H166L167 120H161Z"/><rect id="box" x="152" y="62" width="50" height="96" stroke="#ff6338" stroke-width="2" fill="none"/></svg></div><p id="record"></p><small>Illustrative data only</small></div></section>
+<section id="impact"><div><small>Social impact / UN Sustainable Development Goals</small><h2>Who could benefit<em>?</em></h2>
+<article><b><em>03</em> Good Health and Well-being</b><p>Remote first looks could help firefighters assess a space before entering it.</p></article>
+<article><b><em>09</em> Industry, Innovation and Infrastructure</b><p>A modular platform lets students and researchers test sensors, navigation and computer vision together.</p></article>
+<article><b><em>11</em> Sustainable Cities and Communities</b><p>Staged searches could support emergency preparedness exercises with local response teams.</p></article>
+<p class="note">This proposal covers controlled indoor trials only. Live fires and hazardous smoke are outside its scope.</p>
+<small>Group 07</small><p>Sebire Hakyar · Munawa Abudujilili · Shee Rashid Dina</p></div></section>
+</main><footer><span id="count"></span><progress max="6" value="1"></progress><button id="prev">Previous</button><button id="next">Next</button></footer></body></html>
